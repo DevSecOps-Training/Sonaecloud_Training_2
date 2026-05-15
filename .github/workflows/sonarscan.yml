@@ -36,8 +36,8 @@ jobs:
         with:
           args: >
             -Dsonar.organization=sonarcloudqualitycheck
-            -Dsonar.projectKey=jitu234392_sonarcloud
-            -Dsonar.projectName=sonarcloud-demo
+            -Dsonar.projectKey=DevSecOps-Training_SonarCloudTraining_2026
+            -Dsonar.projectName=devsecops-training-1
             -Dsonar.sources=.
             -Dsonar.exclusions=**/tests/**,**/docs/**,**/vendor/**,**/*.md
             -Dsonar.sourceEncoding=UTF-8
