@@ -21,12 +21,6 @@ jobs:
         with:
           fetch-depth: 0   # REQUIRED for branch & PR analysis
 
-      - name: show cloned repo
-        run: |
-          pwd
-          ls -al
-          dir
-
       # SonarCloud scan (ALL properties inline)
       - name: SonarCloud Scan
         uses: SonarSource/sonarcloud-github-action@v2
@@ -35,9 +29,9 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         with:
           args: >
-            -Dsonar.organization=devsecops-training-1
-            -Dsonar.projectKey=DevSecOps-Training_SonarCloudTraining_2026
-            -Dsonar.projectName=DevSecOps-Training_SonarCloudTraining_2026
+            -Dsonar.organization=sonarcloudtraining-1
+            -Dsonar.projectKey=SonarCloudTraining_Sonarcloud_Training
+            -Dsonar.projectName=SonarCloudTraining_Sonarcloud_Training
             -Dsonar.sources=.
             -Dsonar.exclusions=**/tests/**,**/docs/**,**/vendor/**,**/*.md
             -Dsonar.sourceEncoding=UTF-8
