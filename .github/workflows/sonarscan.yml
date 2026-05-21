@@ -35,9 +35,9 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         with:
           args: >
-            -Dsonar.organization=DevSecOps-Training_SonarCloudTraining_2026
+            -Dsonar.organization=devsecops-training-1
             -Dsonar.projectKey=DevSecOps-Training_SonarCloudTraining_2026
-            -Dsonar.projectName=devsecops-training-1
+            -Dsonar.projectName=DevSecOps-Training_SonarCloudTraining_2026
             -Dsonar.sources=.
             -Dsonar.exclusions=**/tests/**,**/docs/**,**/vendor/**,**/*.md
             -Dsonar.sourceEncoding=UTF-8
